@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_app">#F6F7FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_surface">#F0F2F5</color>
+    <color name="accent">#FF6B00</color>
+    <color name="accent_soft">#1AFF6B00</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="divider">#E5E7EB</color>
+
+    <color name="green_ok">#16A34A</color>
+    <color name="amber_warn">#D97706</color>
+    <color name="red_err">#DC2626</color>
+
+    <color name="widget_bg_start">#FAFFFFFF</color>
+    <color name="widget_bg_end">#FAF1F5F9</color>
+    <color name="widget_stroke">#200F172A</color>
+    <color name="widget_track_fill">#0F0F172A</color>
+    <color name="widget_track_stroke">#180F172A</color>
+    <color name="widget_circle_idle_fill">#0E0F172A</color>
+    <color name="widget_circle_idle_stroke">#1A0F172A</color>
+    <color name="widget_fade_start">#00F1F5F9</color>
+    <color name="widget_fade_end">#EFF1F5F9</color>
+    <color name="widget_text_primary">#0F172A</color>
+    <color name="widget_text_muted">#64748B</color>
+    <color name="widget_icon_idle">#334155</color>
+</resources>
